@@ -1,0 +1,21 @@
+--------------- Build Started: 12/17/2026 22:33:21 Project: Lab_ind, Configuration: ARM GCC 5.4-2016-q2-update Debug ---------------
+The code generation step is up to date.
+arm-none-eabi-gcc.exe -mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=.\CortexM3\ARM_GCC_541\Debug/main.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og -c main.c -o .\CortexM3\ARM_GCC_541\Debug\main.o
+main.c: In function 'main':
+main.c:121:17: error: expected ')' at end of input
+                 int v_int = (int
+                 ^
+main.c:121:17: error: expected declaration or statement at end of input
+main.c:121:21: warning: unused variable 'v_int' [-Wunused-variable]
+                 int v_int = (int
+                     ^
+main.c:121:17: error: expected declaration or statement at end of input
+                 int v_int = (int
+                 ^
+main.c:121:17: error: expected declaration or statement at end of input
+main.c:121:17: error: expected declaration or statement at end of input
+main.c:44:10: warning: unused variable 'tx_buf' [-Wunused-variable]
+     char tx_buf[128];
+          ^
+The command 'arm-none-eabi-gcc.exe' failed with exit code '1'.
+--------------- Build Failed: 12/17/2026 22:33:25 ---------------
